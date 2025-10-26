@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weekly Schedule</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #fff7f0;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #5b4b8a;
+      font-size: 2.2em;
+      margin-bottom: 30px;
+    }
+    .schedule {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .day {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      padding: 15px 20px;
+      border-top: 5px solid #9e7aff;
+    }
+    .day h2 {
+      margin-top: 0;
+      color: #5941a9;
+      text-align: center;
+    }
+    .day ul {
+      list-style: none;
+      padding: 0;
+    }
+    .day ul li {
+      padding: 5px 0;
+      border-bottom: 1px dashed #ddd;
+    }
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>Weekly Schedule</h1>
+  <div class="schedule">
+    <div class="day">
+      <h2>Monday</h2>
+      <ul>
+        <li>06.00 - Bangun</li>
+        <li>06.10–06.40 - Mandi dan persiapan sekolah</li>
+        <li>06.40 - Berangkat Sekolah</li>
+        <li>06.50–13.40 - Sekolah</li>
+        <li>13.40–15.00 - Main di sekolah</li>
+        <li>15.00 - Pulang sekolah</li>
+        <li>15.10–15.40 - Mandi & Makan</li>
+        <li>15.40–18.00 - Tidur / bantu orang tua</li>
+        <li>18.00–21.00 - Main / Kerjain PR</li>
+        <li>21.00 - Tidur</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Tuesday</h2>
+      <ul>
+        <li>06.00 - Bangun</li>
+        <li>06.10–06.40 - Mandi dan persiapan sekolah</li>
+        <li>06.40 - Berangkat Sekolah</li>
+        <li>06.50–13.40 - Sekolah</li>
+        <li>13.40–16.00 - Main di sekolah</li>
+        <li>16.10 - Pulang sekolah</li>
+        <li>16.20–16.40 - Mandi & Makan</li>
+        <li>16.40–18.00 - Tidur / bantu orang tua</li>
+        <li>18.00–21.00 - Main / Kerjain PR</li>
+        <li>21.00 - Tidur</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Wednesday</h2>
+      <ul>
+        <li>06.00 - Bangun</li>
+        <li>06.10–06.40 - Mandi & persiapan sekolah</li>
+        <li>06.40 - Berangkat sekolah</li>
+        <li>06.50–13.40 - Sekolah</li>
+        <li>13.40–16.00 - Main / ekstrakurikuler</li>
+        <li>16.10 - Pulang sekolah</li>
+        <li>16.20–16.40 - Mandi & Makan</li>
+        <li>16.40–18.00 - Kerjain PR / bantu ortu</li>
+        <li>18.00–21.00 - Ibadah / doa malam</li>
+        <li>21.00 - Tidur</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Thursday</h2>
+      <ul>
+        <li>06.00 - Bangun</li>
+        <li>06.10–06.40 - Mandi & persiapan sekolah</li>
+        <li>06.40 - Berangkat sekolah</li>
+        <li>06.50–13.40 - Sekolah</li>
+        <li>15.00 - Pulang sekolah</li>
+        <li>15.10–15.40 - Mandi & Makan</li>
+        <li>15.40–18.00 - Tidur / bantu ortu</li>
+        <li>18.00–21.00 - Main / Kerjain PR</li>
+        <li>21.00 - Tidur</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Friday</h2>
+      <ul>
+        <li>06.00 - Bangun</li>
+        <li>06.10–06.40 - Mandi & persiapan sekolah</li>
+        <li>06.40 - Berangkat sekolah</li>
+        <li>06.50–13.00 - Sekolah</li>
+        <li>15.00 - Pulang sekolah</li>
+        <li>15.10–15.40 - Mandi & Makan</li>
+        <li>15.40–18.00 - Tidur / bantu ortu</li>
+        <li>18.00–21.00 - Main</li>
+        <li>21.00 - Tidur</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Saturday</h2>
+      <ul>
+        <li>06.30 - Bangun</li>
+        <li>06.35 - Mandi</li>
+        <li>06.45 - Anterin adik ke sekolah</li>
+        <li>06.50–08.00 - Beresin rumah</li>
+        <li>08.00 - Makan / Tidur</li>
+        <li>10.00–13.00 - Main</li>
+        <li>13.00–14.00 - Bantu ortu</li>
+        <li>14.00–18.00 - Tidur</li>
+        <li>18.00–21.00 - Main</li>
+        <li>21.00 - Tidur</li>
+      </ul>
+    </div>
+    <div class="day">
+      <h2>Sunday</h2>
+      <ul>
+        <li>06.00 - Bangun</li>
+        <li>06.10–07.20 - Mandi & ke Gereja</li>
+        <li>07.20–12.00 - Ibadah</li>
+        <li>12.00 - Pulang</li>
+        <li>15.00–18.00 - Bantu ortu / rileks</li>
+        <li>18.00–21.00 - Kerjain PR</li>
+        <li>21.00 - Tidur</li>
+      </ul>
+    </div>
+  </div>
+  <footer>
+    © 2025 My Weekly Schedule - dibuat dengan ❤️ oleh [DarrenGPT]
+  </footer>
+</body>
+  </html>
